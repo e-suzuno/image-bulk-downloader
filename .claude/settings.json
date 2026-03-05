@@ -1,0 +1,58 @@
+{
+    "hooks": {
+    
+    },
+    "permissions": {
+      "allow": [
+        "Bash(node --version:*)",
+        "Bash(npm --version:*)",
+        "Bash(touch *)",
+        "Bash(ls:*)",
+        "Bash(npx tsc:*)",
+        "Bash(npm run dev:*)",
+        "Bash(git add *)",
+        "Bash(git commit *)",
+        "Bash(git branch *)",
+        "Bash(git checkout *)",
+        "Bash(git status *)",
+        "Bash(git log *)",
+        "Bash(git diff *)",
+        "Bash(git fetch *)"
+      ],
+      "deny": [
+        "Bash(curl *)",
+        "Bash(sudo *)",
+        "Bash(git reset *)",
+        "Bash(git rebase *)",
+        "Bash(git push *)",
+        "Read(id_rsa)",
+        "Read(id_ed25519)",
+        "Read(**/*token*)",
+        "Read(**/*key*)",
+        "Bash(rm -rf *)",
+        "Bash(rm -rf /)",
+        "Bash(rm -rf ~)",
+        "Bash(rm -rf ~/*)",
+        "Bash(rm -rf /*)",
+        "Bash(rm -rf:*)",
+        "Read(.env)",
+        "Read(.env.local)",
+        "Read(.env.development)",
+        "Read(.env.production)",
+        "Read(**/.env)",
+        "Read(**/.env.local)",
+        "Read(**/.env.development)",
+        "Read(**/.env.production)",
+        "Read(**/*secret*)",
+        "Write(.env)",
+        "Write(.env.local)",
+        "Write(.env.development)",
+        "Write(.env.production)",
+        "Write(**/.env)",
+        "Write(**/.env.local)",
+        "Write(**/.env.development)",
+        "Write(**/.env.production)",
+        "Write(**/*secret*)"
+      ]
+    }
+  }

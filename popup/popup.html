@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Image Bulk Downloader</h1>
+
+    <!-- エリア選択 -->
+    <section class="section">
+      <label class="label">収集エリア:</label>
+      <div class="row">
+        <input type="text" id="selectorInput" class="input" placeholder="未指定（ページ全体）">
+        <button id="selectAreaBtn" class="btn btn-secondary">選択</button>
+        <button id="clearAreaBtn" class="btn btn-danger btn-small" title="選択解除">✕</button>
+      </div>
+      <p class="hint">※ 未指定の場合はページ全体から収集</p>
+    </section>
+
+    <!-- 収集 -->
+    <section class="section">
+      <button id="collectBtn" class="btn btn-primary btn-full">収集開始</button>
+    </section>
+
+    <!-- プレビュー -->
+    <section class="section">
+      <div class="row preview-header">
+        <p id="countDisplay" class="count">収集件数: 0 件</p>
+        <select id="previewLimit" class="select-small" title="プレビュー表示件数">
+          <option value="0">非表示</option>
+          <option value="10" selected>10件</option>
+          <option value="20">20件</option>
+          <option value="-1">すべて</option>
+        </select>
+      </div>
+      <div id="previewArea" class="preview-area"></div>
+      <p id="previewMore" class="preview-more" style="display: none;"></p>
+    </section>
+
+    <!-- ダウンロード -->
+    <section class="section">
+      <button id="downloadBtn" class="btn btn-primary btn-full" disabled>一括ダウンロード</button>
+      <div id="progressSection" class="progress-section" style="display: none;">
+        <div class="progress-bar-container">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <p id="progressText" class="progress-text">0 / 0 件完了</p>
+      </div>
+    </section>
+
+    <!-- ステータス -->
+    <p id="statusText" class="status"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

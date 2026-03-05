@@ -1,0 +1,20 @@
+{
+  "skill_name": "chrome-extension",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "画像をダウンロードするChrome拡張を作りたい。まずmanifest.jsonを作って。downloads APIとstorage APIを使う予定",
+      "expected_output": "Manifest V3準拠のmanifest.jsonが生成され、permissions に downloads と storage が含まれる"
+    },
+    {
+      "id": 1,
+      "prompt": "popupからcontent scriptに指示を送って、ページ上の画像URLを収集して返してもらうコードを書きたい。popup.jsとcollector.jsの両方の通信部分を書いて",
+      "expected_output": "popup.jsとcollector.jsの両方が生成され、chrome.scripting.executeScriptまたはchrome.tabs.sendMessageによる通信が正しく実装されている"
+    },
+    {
+      "id": 2,
+      "prompt": "service_worker.jsでダウンロード処理を書いたんだけど、10件くらいダウンロードすると途中で止まっちゃう。sendResponseも呼ばれない。何が原因？",
+      "expected_output": "Service Workerの停止問題とreturn trueの欠落について言及し、バッチ処理やstorage永続化などの解決策を提示する"
+    }
+  ]
+}
